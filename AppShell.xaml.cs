@@ -1,4 +1,5 @@
 ﻿namespace PopRalucaLab7
+
 {
     public partial class AppShell : Shell
     {
