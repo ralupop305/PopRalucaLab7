@@ -27,6 +27,10 @@
                 <Button Text="Show on Map" Grid.Column="1"  
                     MaximumWidthRequest="200" 
                     Clicked="OnShowMapButtonClicked"></Button>
+                <Button Text="Delete"
+                    Clicked="OnDeleteButtonClicked"
+                    Margin="0,10,0,0"
+                    BackgroundColor="LightPink"/>
             </Grid>
         </StackLayout>
     </ContentPage.Content>

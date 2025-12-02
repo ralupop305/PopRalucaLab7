@@ -56,6 +56,10 @@ namespace PopRalucaLab7.Data
             }
         }
 
+        public Task<int> DeleteShopAsync(Shop shop)
+        {
+            return _database.DeleteAsync(shop);
+        }
 
         public Task<int> DeleteProductAsync(Product product)
         {
